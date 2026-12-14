@@ -1,0 +1,7 @@
+.env
+node_modules/
+.expo/
+uploads/
+dermavision.db
+__pycache__/
+model/*.keras

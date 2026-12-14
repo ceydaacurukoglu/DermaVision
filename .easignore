@@ -1,0 +1,6 @@
+.env
+backend/
+model/
+uploads/
+dermavision.db
+node_modules/
